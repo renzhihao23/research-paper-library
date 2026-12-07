@@ -22,8 +22,9 @@ Every paper should have one preserved PDF, one metadata card, one canonical loca
 5. Build a citation map with [rules/03-citation-protocol.md](rules/03-citation-protocol.md). Prioritize references that supply the paper's core concepts, baselines, or datasets.
 6. Write or update the paper card and notes using [rules/04-note-standard.md](rules/04-note-standard.md) and the files in `templates/`.
 7. Update `00_阅读索引/论文索引.md` and any affected method-topic index.
-8. Run [rules/05-quality-gate.md](rules/05-quality-gate.md) before declaring the task complete.
-9. For version control, follow [rules/06-git-workflow.md](rules/06-git-workflow.md).
+8. Keep README files short and list-first with [rules/07-readme-style.md](rules/07-readme-style.md).
+9. Run [rules/05-quality-gate.md](rules/05-quality-gate.md) before declaring the task complete.
+10. For version control, follow [rules/06-git-workflow.md](rules/06-git-workflow.md).
 
 ## Non-negotiable rules
 
@@ -32,6 +33,7 @@ Every paper should have one preserved PDF, one metadata card, one canonical loca
 - Label content as `原文结论`, `证据`, `审稿判断`, or `待验证` when the distinction affects trust.
 - Keep source files under `10_论文库/`; keep interpretation under `20_精读笔记/` or method topics under `30_方法专题/`.
 - Use relative Markdown links inside the repository.
+- Treat README as an entry page; put detailed procedures in `rules/`.
 - Do not claim an experiment was reproduced unless code, data, configuration, and observed outputs were actually available.
 
 ## Entry points

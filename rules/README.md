@@ -11,5 +11,6 @@
 | `04-note-standard.md` | 论文卡片、精读笔记和比较笔记标准 |
 | `05-quality-gate.md` | 完成前的质量检查 |
 | `06-git-workflow.md` | Git 提交、忽略项和版本管理 |
+| `07-readme-style.md` | README 的结构、表达、长度和链接规范 |
 
 常用模板位于 [`templates/`](../templates/)。
