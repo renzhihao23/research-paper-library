@@ -49,4 +49,3 @@ YYYY_Venue_ModelOrTopic_Short-English-Title_Paper.pdf
 - `README.md`：论文元数据与入口。
 - `YYYY_..._Note.md`：仅当单篇笔记必须与 PDF 同目录时使用。
 - `YYYY_..._Figures/`：从论文导出的关键图，仅用于必要展示并注明页码。
-

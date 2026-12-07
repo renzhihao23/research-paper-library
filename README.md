@@ -77,4 +77,3 @@ YYYY_Venue_ModelOrTopic_Short-English-Title_Paper.pdf
 - 事实、作者主张、审稿推断和待验证假设要分开表述。
 - Markdown 使用相对链接，保证仓库移动后仍可打开。
 - 新增论文后同步更新 `00_阅读索引/论文索引.md`。
-

@@ -56,4 +56,3 @@ SpectVit 用一条轻量、全局的频域门控分支补足窗口注意力的�
 - [完整精读](../../../20_精读笔记/01_SpectVit_论文精读.md)
 - [引用知识地图](../../../20_精读笔记/02_SpectVit_引用知识地图.md)
 - [论文 PDF](./2027_PR_SpectVit_Spectral-Spatial-Gating_Efficient-ViT.pdf)
-

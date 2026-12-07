@@ -33,4 +33,3 @@ These instructions apply to the entire repository.
 - Keep commits atomic.
 - Do not commit generated PDFs, logs, checkpoints, or temporary renders unless they are intentional deliverables.
 - Use commit messages in the form `type(scope): summary`.
-

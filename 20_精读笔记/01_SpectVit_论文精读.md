@@ -189,4 +189,3 @@ SpectVit-S 在 13.2M 参数、29.5G FLOPs 下达到 37.5 mIoU，略优于 PVTv2-
 - 频谱分析：p. 8-9, Figs. 6-8
 - 消融：p. 9, Table 7
 - 结论与限制：p. 10
-

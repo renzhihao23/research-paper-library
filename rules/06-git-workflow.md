@@ -24,4 +24,3 @@ git diff --stat
 - PDF 属于知识资产，可以纳入 Git；不要把它当成可重新生成的小型构建产物。
 - 单篇 PDF 较小时普通 Git 即可。当 PDF 数量和总大小显著增长，或需要频繁替换版本时，再启用 Git LFS。
 - 不提交 `tmp/`、`*.log`、`checkpoints/`、`runs/` 和本地编辑器缓存。
-

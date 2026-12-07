@@ -40,4 +40,3 @@ Every paper should have one preserved PDF, one metadata card, one canonical loca
 - [SpectVit paper card](10_论文库/01_高效视觉主干/01_频域增强ViT/README.md)
 - [SpectVit close-reading note](20_精读笔记/01_SpectVit_论文精读.md)
 - [SpectVit citation map](20_精读笔记/02_SpectVit_引用知识地图.md)
-
