@@ -34,9 +34,11 @@ Every paper should have one preserved PDF, one metadata card, one canonical loca
 - Use relative Markdown links inside the repository.
 - Do not claim an experiment was reproduced unless code, data, configuration, and observed outputs were actually available.
 
-## Existing entry points
+## Entry points
 
 - [README.md](README.md)
-- [SpectVit paper card](10_论文库/01_高效视觉主干/01_频域增强ViT/README.md)
-- [SpectVit close-reading note](20_精读笔记/01_SpectVit_论文精读.md)
-- [SpectVit citation map](20_精读笔记/02_SpectVit_引用知识地图.md)
+- [Paper index](00_阅读索引/论文索引.md)
+- [Reading queue](00_阅读索引/阅读队列.md)
+- [Paper library](10_论文库/README.md)
+- [Reading notes](20_精读笔记/README.md)
+- [Templates](templates/)

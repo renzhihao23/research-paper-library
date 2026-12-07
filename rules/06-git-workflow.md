@@ -4,8 +4,8 @@
 
 一次提交只完成一个可说明的目标：
 
-- `docs(index): add SpectVit metadata card`
-- `notes(spectvit): map core references`
+- `docs(paper-id): add metadata card`
+- `notes(paper-id): map core references`
 - `refactor(library): normalize paper filenames`
 - `chore(repo): initialize paper-library guidelines`
 

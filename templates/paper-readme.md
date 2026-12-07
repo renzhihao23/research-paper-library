@@ -10,10 +10,10 @@ status: queued
 primary_category: 00_category
 secondary_tags:
   - tag
-pdf: ./YYYY_Venue_ModelOrTopic_Short-English-Title_Paper.pdf
+pdf: ./paper.pdf
 sha256: unknown
-note: ../../20_精读笔记/paper-note.md
-citation_map: ../../20_精读笔记/paper-citations.md
+note: ../../../../20_精读笔记/YYYY-venue-paper-id__close-reading.md
+citation_map: ../../../../20_精读笔记/YYYY-venue-paper-id__citation-map.md
 ---
 
 # Paper Title
