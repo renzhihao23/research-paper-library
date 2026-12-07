@@ -1,0 +1,21 @@
+# Temporary PDF renders and working files
+tmp/
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Training and experiment outputs
+runs/
+checkpoints/
+wandb/
+*.log
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
