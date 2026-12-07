@@ -12,8 +12,8 @@ secondary_tags:
   - tag
 pdf: ./paper.pdf
 sha256: unknown
-note: ../../../../20_精读笔记/YYYY-venue-paper-id__close-reading.md
-citation_map: ../../../../20_精读笔记/YYYY-venue-paper-id__citation-map.md
+note: ../../../../notes/YYYY-venue-paper-id-close-reading.md
+citation_map: ../../../../notes/YYYY-venue-paper-id-citation-map.md
 ---
 
 # Paper Title

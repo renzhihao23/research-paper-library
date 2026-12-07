@@ -10,7 +10,7 @@ year: 2027
 venue: Pattern Recognition
 doi: 10.1016/j.patcog.2026.114749
 status: reviewed
-primary_category: 01_高效视觉主干
+primary_category: efficient-backbones
 secondary_tags:
   - Vision-Transformer
   - Window-Attention
@@ -21,8 +21,8 @@ secondary_tags:
   - Dense-Prediction
 pdf: ./paper.pdf
 sha256: 6E979EF23CB8257A52BCBEF577F3F57E1B7B18F2A31EDF7EAE517EDCB461C1EC
-note: ../../../../20_精读笔记/2027-pr-spectvit__close-reading.md
-citation_map: ../../../../20_精读笔记/2027-pr-spectvit__citation-map.md
+note: ../../../../notes/2027-pr-spectvit-close-reading.md
+citation_map: ../../../../notes/2027-pr-spectvit-citation-map.md
 ---
 
 # SpectVit
@@ -53,6 +53,6 @@ SpectVit 用一条轻量、全局的频域门控分支补足窗口注意力的�
 
 ## 阅读入口
 
-- [完整精读](../../../../20_精读笔记/2027-pr-spectvit__close-reading.md)
-- [引用知识地图](../../../../20_精读笔记/2027-pr-spectvit__citation-map.md)
+- [完整精读](../../../../notes/2027-pr-spectvit-close-reading.md)
+- [引用知识地图](../../../../notes/2027-pr-spectvit-citation-map.md)
 - [论文 PDF](./paper.pdf)

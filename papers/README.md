@@ -4,12 +4,12 @@
 
 | 目录 | 收录范围 |
 | --- | --- |
-| `01_高效视觉主干` | 可迁移到分类、检测和分割的高效 backbone |
-| `02_经典注意力与ViT` | ViT、窗口注意力、路由注意力和注意力机制基础 |
-| `03_频域建模` | Fourier、wavelet、spectral filter 等频域方法 |
-| `04_密集预测` | 检测、实例分割、语义分割的结构创新 |
-| `05_轻量化主干` | 以移动端、低延迟和低功耗为主要目标 |
-| `99_待分类` | 已入库但尚未完成分类判断的论文 |
+| `efficient-backbones` | 可迁移到分类、检测和分割的高效 backbone |
+| `attention-and-vit` | ViT、窗口注意力、路由注意力和注意力机制基础 |
+| `frequency-modeling` | Fourier、wavelet、spectral filter 等频域方法 |
+| `dense-prediction` | 检测、实例分割、语义分割的结构创新 |
+| `lightweight-backbones` | 以移动端、低延迟和低功耗为主要目标 |
+| `uncategorized` | 已入库但尚未完成分类判断的论文 |
 
 ## 存储协议
 

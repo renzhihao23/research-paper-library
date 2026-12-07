@@ -21,8 +21,8 @@
 5. 在唯一主分类的二级主题下建立 `YYYY-venue-paper-id/` 论文目录。
 6. 将原始 PDF 保存为 `paper.pdf`，在同一目录创建 `README.md` 论文卡片。
 7. 只有实际存在附件或复现代码时，才创建 `assets/`、`supplement/` 或 `reproduce/`。
-8. 在 `00_阅读索引/论文索引.md` 增加一行，并按需加入 `阅读队列.md`。
-9. 若存在补充材料，优先放入该论文目录下的 `supplement/`；跨论文共享材料才放 `90_附件/`。
+8. 在 `catalog/paper-index.md` 增加一行，并按需加入 `阅读队列.md`。
+9. 若存在补充材料，优先放入该论文目录下的 `supplement/`；跨论文共享材料才放 `attachments/`。
 
 ## 版本处理
 

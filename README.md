@@ -4,10 +4,10 @@
 
 ## 快速入口
 
-- 查找论文：[论文索引](./00_阅读索引/论文索引.md)
-- 查看进度：[阅读队列](./00_阅读索引/阅读队列.md)
-- 浏览笔记：[精读笔记](./20_精读笔记/README.md)
-- 添加论文：[入库规范](./rules/00-paper-intake.md)
+- 查找论文：[论文索引](./catalog/paper-index.md)
+- 查看进度：[阅读队列](./catalog/reading-queue.md)
+- 浏览笔记：[精读笔记](./notes/README.md)
+- 添加论文：[入库规范](./rules/paper-intake.md)
 - 查看规范：[rules/](./rules/README.md)
 
 ## 安装
@@ -24,12 +24,12 @@ cd research-paper-library
 
 ```text
 .
-├─ 00_阅读索引/   # 总索引、阅读队列和标签
-├─ 10_论文库/     # PDF、论文卡片和附件
-├─ 20_精读笔记/   # 精读、引用地图和比较
-├─ 30_方法专题/   # 跨论文方法总结
-├─ 80_复现与实验/ # 复现记录
-├─ 90_附件/       # 共享附件
+├─ catalog/   # 总索引、阅读队列和标签
+├─ papers/     # PDF、论文卡片和附件
+├─ notes/   # 精读、引用地图和比较
+├─ topics/   # 跨论文方法总结
+├─ reproduction/ # 复现记录
+├─ attachments/       # 共享附件
 ├─ rules/         # 项目规范
 └─ templates/     # Markdown 模板
 ```
@@ -37,7 +37,7 @@ cd research-paper-library
 ## 论文目录
 
 ```text
-10_论文库/
+papers/
 └─ 一级分类/
    └─ 二级主题/
       └─ YYYY-venue-paper-id/
@@ -60,7 +60,7 @@ cd research-paper-library
 6. 更新论文索引。
 7. 按需加入阅读队列。
 
-完整步骤见 [入库规范](./rules/00-paper-intake.md)。
+完整步骤见 [入库规范](./rules/paper-intake.md)。
 
 ## 阅读论文
 
@@ -69,16 +69,16 @@ cd research-paper-library
 3. 记录引用关系和局限。
 4. 更新论文卡片和索引。
 
-规范见 [阅读规范](./rules/02-reading-protocol.md) 和 [引用规范](./rules/03-citation-protocol.md)。
+规范见 [阅读规范](./rules/reading-protocol.md) 和 [引用规范](./rules/citation-protocol.md)。
 
 ## 命名
 
 - 论文目录：`YYYY-venue-paper-id/`
 - 论文原件：`paper.pdf`
 - 论文卡片：`README.md`
-- 精读笔记：`YYYY-venue-paper-id__close-reading.md`
-- 引用地图：`YYYY-venue-paper-id__citation-map.md`
-- 横向比较：`topic__comparison.md`
+- 精读笔记：`YYYY-venue-paper-id-close-reading.md`
+- 引用地图：`YYYY-venue-paper-id-citation-map.md`
+- 横向比较：`topic-comparison.md`
 
 ## 状态
 
@@ -98,15 +98,15 @@ cd research-paper-library
 - 临时文件不提交 Git。
 - README 使用短句和列表。
 
-README 写法见 [README 规范](./rules/07-readme-style.md)。
+README 写法见 [README 规范](./rules/readme-style.md)。
 
 ## 文档
 
 - 项目技能：[SKILL.md](./SKILL.md)
 - 项目约束：[AGENTS.md](./AGENTS.md)
 - 全部规则：[rules/README.md](./rules/README.md)
-- 索引说明：[00_阅读索引/README.md](./00_阅读索引/README.md)
-- 论文库说明：[10_论文库/README.md](./10_论文库/README.md)
+- 索引说明：[catalog/README.md](./catalog/README.md)
+- 论文库说明：[papers/README.md](./papers/README.md)
 
 ## 许可
 

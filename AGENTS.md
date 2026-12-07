@@ -19,7 +19,7 @@ These instructions apply to the entire repository.
 - Follow `SKILL.md` and the rules in `rules/`.
 - One PDF has one canonical location. Use tags for secondary topics.
 - Every paper folder contains a `README.md` metadata card.
-- Update `00_阅读索引/论文索引.md` whenever a paper is added, renamed, reclassified, or changes reading status.
+- Update `catalog/paper-index.md` whenever a paper is added, renamed, reclassified, or changes reading status.
 
 ## Writing discipline
 
