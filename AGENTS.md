@@ -4,7 +4,7 @@ These instructions apply to the entire repository.
 
 ## Scope
 
-- This repository organizes papers on vision transformers, efficient visual backbones, attention, frequency-domain modeling, dense prediction, and related evaluation methods.
+- This repository organizes research papers. Its current collection focuses on vision transformers, efficient visual backbones, attention, frequency-domain modeling, dense prediction, and related evaluation methods.
 - Use Chinese for explanations and notes by default. Keep important technical terms in English in parentheses when that improves precision.
 
 ## Source discipline

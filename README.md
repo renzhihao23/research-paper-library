@@ -17,7 +17,7 @@
 
 ```powershell
 git clone <repository-url>
-cd vision-transformer-paper-library
+cd research-paper-library
 ```
 
 ## 目录

@@ -1,11 +1,11 @@
 ---
-name: vision-transformer-paper-library
-description: Maintain and use this local vision-transformer paper library for PDF intake, taxonomy and naming, evidence-based paper reading, citation mapping, literature notes, and quality review. Use when adding, classifying, renaming, summarizing, comparing, or extracting references from papers in this repository.
+name: research-paper-library
+description: Maintain and use this local research-paper library for PDF intake, taxonomy and naming, evidence-based paper reading, citation mapping, literature notes, and quality review. Use when adding, classifying, renaming, summarizing, comparing, or extracting references from papers in this repository.
 metadata:
   short-description: Organize and read papers in this library
 ---
 
-# Vision Transformer Paper Library
+# Research Paper Library
 
 Use this skill to keep the paper library searchable and its notes trustworthy. The repository is a durable knowledge base, not a scratch folder.
 
