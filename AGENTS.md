@@ -29,6 +29,7 @@ These instructions apply to the entire repository.
 - Use relative Markdown links so the repository remains portable.
 - Keep README files list-first, short, and focused on navigation or quick start.
 - Put detailed explanations in `rules/`, notes, or topic documents, not in the root README.
+- Keep the root English and Simplified Chinese README versions synchronized.
 
 ## Version control
 
