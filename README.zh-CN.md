@@ -10,6 +10,7 @@
 - 查看进度：[阅读队列](./catalog/reading-queue.md)
 - 浏览笔记：[精读笔记](./notes/README.md)
 - 添加论文：[入库规范](./rules/paper-intake.md)
+- 提交规范：[Git 工作流](./rules/git-workflow.md)
 - 查看规范：[rules/](./rules/README.md)
 
 ## 安装

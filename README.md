@@ -10,6 +10,7 @@ A Git-managed local knowledge base for archiving papers, reading literature, org
 - Track reading: [Reading queue](./catalog/reading-queue.md)
 - Browse notes: [Reading notes](./notes/README.md)
 - Add a paper: [Paper intake](./rules/paper-intake.md)
+- Commit format: [Git workflow](./rules/git-workflow.md)
 - Read the rules: [rules/](./rules/README.md)
 
 ## Installation
