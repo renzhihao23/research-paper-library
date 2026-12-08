@@ -22,16 +22,14 @@ GitHub 没有强制的目录命名标准。本项目采用主流仓库的通用�
 
 | 分类 | 判定 |
 | --- | --- |
-| `efficient-backbones` | 提出可迁移到分类、检测、分割的 backbone |
-| `attention-and-vit` | 基础 ViT 或注意力机制本身 |
-| `frequency-modeling` | 核心创新是 Fourier、wavelet 或 spectral operator |
-| `dense-prediction` | 目标检测、实例分割、语义分割的结构创新 |
-| `lightweight-backbones` | 主要目标是移动端、低 FLOPs/低延迟部署 |
+| `models-and-architectures` | ViT、CNN、混合架构、高效主干和频域增强模型 |
+| `learning-methods` | 表示学习、正则化、概率预测和不确定性建模 |
+| `dense-prediction` | 目标检测、实例分割和语义分割方法 |
 | `uncategorized` | 暂时无法可靠判断主分类 |
 
-如果论文同时是“高效主干 + 频域增强”，以 `efficient-backbones` 为主分类，`频域增强` 和 `高效ViT` 作为标签。
+如果论文同时涉及多个方法方向，只保留一个最接近主要贡献的宽分类，其余全部作为标签。
 
-分类不是封闭枚举。连续出现多篇无法归入现有分类的论文时，可以新增一级或二级分类，但必须同步更新 `papers/README.md`、索引和导航链接。
+分类不是封闭枚举。只有出现稳定的新研究方向时才新增宽分类，并同步更新 `papers/README.md`、索引和导航链接。
 
 ## 推荐标签
 
@@ -53,14 +51,13 @@ GitHub 没有强制的目录命名标准。本项目采用主流仓库的通用�
 
 ```text
 papers/
-└─ 一级分类/
-   └─ 二级主题/
-      └─ YYYY-venue-paper-id/
-         ├─ README.md
-         ├─ paper.pdf
-         ├─ assets/
-         ├─ supplement/
-         └─ reproduce/
+└─ broad-category/
+   └─ YYYY-venue-paper-id/
+      ├─ README.md
+      ├─ paper.pdf
+      ├─ assets/
+      ├─ supplement/
+      └─ reproduce/
 ```
 
 论文 ID 要求：

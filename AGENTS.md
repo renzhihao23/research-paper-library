@@ -30,6 +30,7 @@ These instructions apply to the entire repository.
 - Keep README files list-first, short, and focused on navigation or quick start.
 - Put detailed explanations in `rules/`, notes, or topic documents, not in the root README.
 - Keep the root English and Simplified Chinese README versions synchronized.
+- Keep the repository PDF as the canonical copy and use Zotero linked attachments.
 
 ## Version control
 

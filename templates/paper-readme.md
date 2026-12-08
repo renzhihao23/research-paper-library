@@ -12,8 +12,10 @@ secondary_tags:
   - tag
 pdf: ./paper.pdf
 sha256: unknown
-note: ../../../../notes/YYYY-venue-paper-id-close-reading.md
-citation_map: ../../../../notes/YYYY-venue-paper-id-citation-map.md
+note: ../../../notes/YYYY-venue-paper-id-close-reading.md
+citation_map: ../../../notes/YYYY-venue-paper-id-citation-map.md
+zotero_item_key: null
+zotero_citation_key: null
 ---
 
 # Paper Title

@@ -12,5 +12,6 @@
 | `quality-gate.md` | 完成前的质量检查 |
 | `git-workflow.md` | Git 提交、忽略项和版本管理 |
 | `readme-style.md` | README 的结构、表达、长度和链接规范 |
+| `zotero-integration.md` | Zotero 元数据、附件和 BibTeX 集成 |
 
 常用模板位于 [`templates/`](../templates/)。

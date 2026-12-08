@@ -7,10 +7,12 @@
 ## 快速入口
 
 - 查找论文：[论文索引](./catalog/paper-index.md)
+- 按问题阅读：[研究地图](./catalog/research-map.md)
 - 查看进度：[阅读队列](./catalog/reading-queue.md)
 - 浏览笔记：[精读笔记](./notes/README.md)
 - 添加论文：[入库规范](./rules/paper-intake.md)
 - 提交规范：[Git 工作流](./rules/git-workflow.md)
+- Zotero 集成：[Zotero 规范](./rules/zotero-integration.md)
 - 查看规范：[rules/](./rules/README.md)
 
 ## 安装
